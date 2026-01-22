@@ -1,0 +1,108 @@
+.ella{
+    height: 35px;
+    width: 60%;
+    background-color: gainsboro;
+    padding-left: 1%;
+    margin: auto;
+    padding-top: 20px;
+    margin-bottom: 20px;
+
+}
+.martha{
+    height: 300px;
+    width: 60%;
+    background-color:gainsboro;
+    margin: auto;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    font-size: x-large;
+    font-style: italic;
+    padding-top: 30px;
+
+}
+.esther{
+    height: 300px;
+    width: 60%;
+    background-color: gainsboro;
+    margin: auto;
+    margin-bottom: 10px;
+    font-size: x-large;
+    font-style: italic;
+}
+.trust{
+    height: 100px;
+    width: 60%;
+    background-color: gainsboro;
+    margin: auto;
+    margin-bottom: 10px;
+    font-size: x-large;
+    font-style: italic;
+    padding-left: 10px;
+    padding-top: 20px;
+}
+.comfort{
+    height: 40px;
+    width: 10%;
+    margin-bottom:25px;
+    font-size: x-large;
+    background-color: grey;
+    font-style: italic;
+}
+.seanice{
+    height: 40px;
+    width: 10%;
+    margin-bottom: 25px;
+    font-size: x-large;
+    background-color: grey;
+    font-style: italic;
+}
+.noreen{
+    height: 40px;
+    width: 10%;
+    margin-bottom:25px;
+    font-size: x-large;
+    background-color: grey;
+}
+.email{
+    height: 20px;
+    width: 50%;
+    margin: auto;
+    margin-bottom:5px;
+    font-size: x-large;
+    background-color:ghostwhite
+}
+.subject{
+    height: 20px;
+    width: 50%;
+    margin: auto;
+    margin-bottom: 10px;
+    font-size: x-large;
+    background-color: ghostwhite
+}
+.Name{
+    height: 20px;
+    width: 50%;
+    margin: auto;
+    margin-bottom: 10px;
+    font-size: x-large;
+    background-color:ghostwhite
+}
+.Message{
+    height: 90px;
+    width: 98%;
+    margin: auto;
+    margin-bottom: 10px;
+    font-size: x-large;
+    background-color:ghostwhite
+}
+.Submit{
+    height: 80px;
+    width: 200px;
+    margin: auto;
+    margin-bottom: 20px;
+    font-size: xx-large;
+    background-color: grey;
+    font-style: italic;
+    padding-left: 10px;
+    margin-left: 300px;
+}
