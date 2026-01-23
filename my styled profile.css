@@ -12,29 +12,34 @@
     width: 60%;
     background-color: gainsboro;
     margin: auto;
-    font-size: x-large;
+    font-size: large;
     font-style: italic;
     margin-bottom: 10px;
+    color: white;
 }
 .tunu{
     height: 200px;
     width: 60%;
     background-color: gainsboro;
     margin: auto;
-    font-size: x-large;
+    font-size: small;
     font-style: italic;
     margin-bottom: 10px;
+    text-align: center;
     padding-left: 10px;
+    
+
 }
 .and{
     height: 100px;
     width: 60%;
     background-color: gainsboro;
     margin: auto;
-    font-size: x-large;
+    font-size:small;
     font-style: italic;
     margin-bottom: 20px;
-    padding-left: 20px;
+    text-align: center;
+    padding-top: 30px;
 
 }
 .treasure{
@@ -42,23 +47,26 @@
     width: 10%;
     background-color: grey;
     margin-bottom: 25px;
-    font-size: x-large;
+    font-size: large;
+    color: white;
 }
 .triumph{
     height: 40px;
     width: 10%;
     background-color: grey;
-    font-size: x-large;
+    font-size: large;
     font-style: italic;
     margin-bottom: 25px;
+    color: white;
 }
 .taibu{
     height: 40px;
     width: 12%;
     background-color: grey;
-    font-size: x-large;
+    font-size: large;
     font-style: italic;
     margin-bottom: auto;
+    color: white;
 }
 .king{
     height: 800px;
@@ -75,6 +83,7 @@
     margin: auto;
     background-color: gray;
     padding-left: 10px;
+    color: white;
 }
 .black{
     height: 400px;
@@ -82,6 +91,7 @@
     background-color: ghostwhite;
     margin: auto;
     margin-bottom: 10px;
+    text-align: center;
 }
 .grey{
     height: 390px;
